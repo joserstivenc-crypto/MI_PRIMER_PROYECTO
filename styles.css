@@ -1,0 +1,66 @@
+/* Estilo general de body */
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background-color: #09eb27;
+background-image:
+radial-gradient(circle at 20% 20%, #0cc515 0%, transparent 50%),
+radial-gradient(circle at 80% 80%, #bfdbfe 0%, transparent 50%);
+margin: 0;
+padding: 36px 24px;
+color: #1e293b;
+text-align: center;
+min-height: 100vh;
+box-sizing: border-box;
+}
+
+/* Título principal */
+h1 {
+color: #db4804;
+font-size: 2em;
+font-weight: 800;
+margin: 0 0 8px;
+text-shadow: 3px 3px 0px #ddd6fe;
+letter-spacing: -1px;
+border-bottom: 5px solid #f59e0b;
+display: inline-block;
+padding-bottom: 6px;
+}
+/* Párrafo */
+p {
+font-size: 1em;
+background: linear-gradient(135deg, #ede9fe, #dbeafe);
+padding: 14px 22px;
+border-radius: 14px;
+display: block;
+border-left: 6px solid #7c3aed;
+box-shadow: 4px 4px 0px #a78bfa;
+max-width: 480px;
+line-height: 1.6;
+color: #1e293b;
+/* Centrado horizontal (auto) con un margen inferior de 20px */
+margin: 0 auto 20px;
+}
+/* Botón */
+button {
+background-color: #f53b03;
+color: white;
+border: none;
+padding: 10px 24px;
+font-size: 0.95em;
+font-weight: bold;
+border-radius: 30px;
+display: block;
+margin: 0 auto;
+cursor: pointer;
+box-shadow: 4px 4px 0px #4c1d95;
+transition: transform 0.1s ease;
+}
+button:hover {
+transform: translate(-2px, -2px);
+box-shadow: 6px 6px 0px #4c1d95;
+}
+button:active {
+transform: translate(2px, 2px);
+box-shadow: 2px 2px 0px #4c1d95;
+
+}
